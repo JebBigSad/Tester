@@ -1,0 +1,1 @@
+export const multyply = (a, b) => a * b;
